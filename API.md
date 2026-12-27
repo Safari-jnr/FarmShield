@@ -13,7 +13,7 @@ All endpoints return JSON. No authentication required for read endpoints.
 ```json
 {
   "name": "Adegboyega Faruq",
-  "phone": "+2349023527870",
+  "phone": "+2348012345678",
   "email": "farmer@example.com",
   "password": "yourpassword",
   "language": "en"
@@ -24,7 +24,7 @@ Returns: `{ access_token, user: { id, name, phone, email, points, badge_level } 
 ### Login
 `POST /auth/login`
 ```json
-{ "phone": "+2349023527870", "password": "yourpassword" }
+{ "phone": "+2348012345678", "password": "yourpassword" }
 ```
 Returns: `{ access_token, user: { id, name, phone, email, points, badge_level } }`
 
@@ -140,7 +140,7 @@ Endpoint ready for ESP32/Arduino sensor kits to push real soil readings.
 ```json
 {
   "device_id": "sensor-001",
-  "api_key": "farmshield-iot-v1",
+  "api_key": "your-device-api-key",
   "lat": 9.0765,
   "lng": 7.3986,
   "ph_level": 6.8,
